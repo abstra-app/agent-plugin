@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "abstra",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Build and operate Abstra workflow automations: Python stages, connectors, tables, executions and deploys in your Abstra organization.",
   "author": {
     "name": "Abstra",
@@ -75,7 +75,7 @@
             {
               "description": "Create a stage in the editor",
               "prompt": "Create a job in my Abstra project that prints \"hello\" and show me the code.",
-              "tools_triggered": "get_platform_guide, get_guide, create_stage, write_file",
+              "tools_triggered": "get_guide, create_stage, write_file",
               "expected_behavior": "Creates a new job stage in the editor of the test project with a script that prints hello, and shows the code. Nothing is deployed to production."
             }
           ],

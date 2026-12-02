@@ -23,8 +23,9 @@ connected by transitions, and it lives inside an organization.
    project, and what the user can ask next (for example: explain the
    workflow, investigate failed executions, add a stage, query a table).
 
-Before building or changing a project, call `get_platform_guide` once per
-conversation.
+Each tool's description says how to use it. Before writing code for a stage
+type or an SDK topic (tables, files, connectors, ...), call `get_guide` for
+that topic.
 
 Changes made through the editor tools stay in development until `deploy`.
 `deploy`, `update_env_vars`, `run_production_snippet` and connector writes
